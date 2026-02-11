@@ -1,0 +1,85 @@
+@use "styles/variables" as *;
+
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  border: none;
+  cursor: pointer;
+  transition:
+    background-color $transition-normal,
+    box-shadow $transition-normal,
+    transform $transition-fast,
+    opacity $transition-normal;
+  outline: none;
+}
+
+.ui-button--primary {
+  background: $gradient-button-primary-overlay, $color-brand;
+  border: $border-button-primary;
+  box-shadow: $shadow-button-primary;
+  color: $color-neutral-50;
+}
+
+.ui-button--primary:hover:not(:disabled) {
+  opacity: 0.95;
+}
+
+.ui-button--primary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: $shadow-button-primary-active;
+}
+
+.ui-button--danger {
+  background: $color-error;
+  border: $border-button-danger;
+  color: $color-neutral-50;
+}
+
+.ui-button--danger:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.ui-button--block {
+  width: 100%;
+}
+
+.ui-button--icon-only {
+  padding: 0;
+  min-width: 42px;
+  min-height: 42px;
+}
+
+.ui-button--secondary {
+  background-color: transparent;
+  border: $border-button-secondary;
+  color: $color-text-primary;
+}
+
+.ui-button--secondary:hover:not(:disabled) {
+  background-color: $color-neutral-100;
+}
+
+.ui-button--ghost {
+  background: transparent;
+  border: none;
+  color: $color-icon-muted;
+}
+
+.ui-button--ghost:hover:not(:disabled) {
+  background-color: $color-neutral-100;
+  color: $color-icon-hover;
+}
+
+.ui-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,286 @@
+@use "./variables" as *;
+
+:root {
+  --color-primary: #{$color-primary};
+  --color-primary-dark: #{$color-primary-dark};
+  --color-secondary: #{$color-secondary};
+
+  --color-brand: #{$color-brand};
+  --color-brand-border: #{$color-brand-border};
+  --color-brand-soft: #{$color-brand-soft};
+
+  --color-neutral-50: #{$color-neutral-50};
+  --color-neutral-100: #{$color-neutral-100};
+  --color-neutral-200: #{$color-neutral-200};
+  --color-neutral-300: #{$color-neutral-300};
+  --color-neutral-400: #{$color-neutral-400};
+  --color-neutral-500: #{$color-neutral-500};
+  --color-neutral-600: #{$color-neutral-600};
+  --color-neutral-700: #{$color-neutral-700};
+  --color-neutral-800: #{$color-neutral-800};
+  --color-neutral-900: #{$color-neutral-900};
+
+  --color-success: #{$color-success};
+  --color-error: #{$color-error};
+  --color-error-dark: #{$color-error-dark};
+
+  --color-background: #{$color-background};
+  --color-background-secondary: #{$color-background-secondary};
+  --color-background-tertiary: #{$color-background-tertiary};
+
+  --color-text-primary: #{$color-text-primary};
+  --color-text-secondary: #{$color-text-secondary};
+  --color-text-tertiary: #{$color-text-tertiary};
+  --color-text-muted: #{$color-text-muted};
+
+  --color-border: #{$color-border};
+  --color-border-light: #{$color-border-light};
+  --color-border-dark: #{$color-border-dark};
+
+  --color-low-rating: #{$color-low-rating};
+
+  --color-shadow: #{$shadow-card};
+  --color-shadow-light: #{$shadow-card-light};
+
+  --gradient-primary: linear-gradient(
+    135deg,
+    #{$color-primary} 0%,
+    #{$color-secondary} 100%
+  );
+  --gradient-progress: linear-gradient(
+    90deg,
+    #{$color-primary} 0%,
+    #{$color-secondary} 100%
+  );
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-xxl: 24px;
+  --spacing-xxxl: 30px;
+  --spacing-xxxxl: 40px;
+
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  --border-radius-xl: 12px;
+  --border-radius-xxl: 24px;
+  --border-radius-3xl: 34px;
+  --border-radius-4xl: 40px;
+  --border-radius-pill: 999px;
+
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-xxl: 28px;
+
+  --transition-fast: 0.1s;
+  --transition-normal: 0.2s;
+  --transition-slow: 0.3s;
+
+  --shadow-soft-lg: #{$shadow-soft-lg};
+  --shadow-button-primary: #{$shadow-button-primary};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  padding: var(--spacing-xxl);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-between {
+  justify-content: space-between;
+}
+
+.flex-center {
+  justify-content: center;
+  align-items: center;
+}
+
+.gap-sm {
+  gap: var(--spacing-sm);
+}
+
+.gap-md {
+  gap: var(--spacing-md);
+}
+
+.gap-lg {
+  gap: var(--spacing-lg);
+}
+
+.gap-xl {
+  gap: var(--spacing-xl);
+}
+
+.button {
+  padding: var(--spacing-md) var(--spacing-xl);
+  border: none;
+  border-radius: var(--border-radius-lg);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    opacity var(--transition-normal),
+    transform var(--transition-fast),
+    background-color var(--transition-normal);
+  outline: none;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: var(--gradient-primary);
+  color: $color-neutral-50;
+}
+
+.button-primary:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.button-success {
+  background-color: var(--color-success);
+  color: $color-neutral-50;
+}
+
+.button-success:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.button-error {
+  background-color: var(--color-error);
+  color: $color-neutral-50;
+}
+
+.button-error:hover:not(:disabled) {
+  background-color: var(--color-error-dark);
+}
+
+.button-secondary {
+  background-color: #6c757d;
+  color: $color-neutral-50;
+}
+
+.button-secondary:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.input {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  font-size: var(--font-size-lg);
+  transition: border-color var(--transition-normal);
+  outline: none;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.input.error {
+  border-color: var(--color-error);
+}
+
+.input:disabled {
+  background-color: var(--color-background-tertiary);
+  cursor: not-allowed;
+}
+
+.input-sm {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-md);
+  border-width: 1px;
+}
+
+.label {
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.error-message {
+  color: var(--color-error);
+  font-size: var(--font-size-sm);
+  margin-top: var(--spacing-xs);
+}
+
+.card {
+  background: var(--color-background);
+  border-radius: var(--border-radius-xl);
+  box-shadow: 0 10px 40px var(--color-shadow);
+  padding: var(--spacing-xxxxl);
+}
+
+.heading {
+  font-size: var(--font-size-xxl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.heading-sm {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.toast-notification {
+  position: fixed;
+  bottom: var(--spacing-xxl);
+  right: var(--spacing-xxl);
+  color: $color-neutral-50;
+  padding: var(--spacing-lg) var(--spacing-xxl);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 4px 12px var(--color-shadow-light);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity var(--transition-slow),
+    transform var(--transition-slow);
+}
+
+.toast-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}

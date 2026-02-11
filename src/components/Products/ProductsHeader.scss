@@ -1,0 +1,110 @@
+@use "@/styles/variables" as *;
+
+.products-header {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  height: 105px;
+  background: $color-background;
+  border-radius: 10px;
+  flex: none;
+  align-self: stretch;
+  flex-grow: 0;
+  margin-bottom: 30px;
+  margin-top: 20px;
+
+  &__title {
+    font-family: $font-family-cairo;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 45px;
+    color: $color-text-dark-soft;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+
+  &__search-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+
+  &__search {
+    flex: 1 1 0%;
+    min-width: 0;
+    max-width: 1023px;
+  }
+
+  &__divider {
+    width: 1px;
+    height: 56px;
+    background: $color-neutral-control;
+    opacity: 0.5;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  &__icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    gap: 30px;
+    flex: none;
+    flex-shrink: 0;
+    min-height: 28px;
+  }
+
+  &__icon-btn {
+    position: relative;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    min-width: 28px;
+    min-height: 28px;
+    border-radius: 8px;
+
+    &--bell {
+      .products-header__badge {
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 18px;
+        text-align: center;
+        color: #fff;
+        background: #7c3aed;
+        border-radius: 9px;
+      }
+    }
+  }
+
+  &__icon-svg {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  &__badge {
+    pointer-events: none;
+  }
+
+  &__logout {
+    flex-shrink: 0;
+  }
+}

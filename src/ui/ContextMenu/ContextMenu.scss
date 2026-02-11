@@ -1,0 +1,32 @@
+@use "styles/variables" as *;
+
+.ui-context-menu__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &--open .ui-button {
+    color: $color-brand;
+
+    svg path {
+      fill: $color-brand;
+    }
+  }
+}
+
+.ui-context-menu__dropdown {
+  min-width: 160px;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-dropdown;
+  padding: $spacing-xs 0;
+
+  .ant-dropdown-menu-item {
+    padding: $spacing-sm $spacing-md;
+    font-size: $font-size-md;
+    line-height: 1.4;
+
+    &:hover {
+      background-color: $color-neutral-100;
+    }
+  }
+}

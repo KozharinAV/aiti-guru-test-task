@@ -1,0 +1,20 @@
+@use "@/styles/variables" as *;
+
+.product-modal {
+  .ant-modal-title {
+    font-family: $font-family-inter;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 110%;
+    letter-spacing: -0.015em;
+    color: $color-text-primary;
+    margin: 0;
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+}

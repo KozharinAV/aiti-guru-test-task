@@ -1,0 +1,23 @@
+@use "styles/variables" as *;
+
+.ui-card {
+  background: $color-neutral-50;
+  border-radius: $radius-4xl;
+  box-shadow: $shadow-soft-lg;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ui-card-inner {
+  width: 100%;
+  max-width: 527px;
+  background: $gradient-card-inner;
+  border-radius: $radius-3xl;
+  padding: 48px 58px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}

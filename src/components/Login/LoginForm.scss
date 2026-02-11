@@ -1,0 +1,162 @@
+@use "@/styles/global.scss";
+@use "@/styles/variables" as *;
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: $gradient-login-background;
+  padding: $spacing-xl;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 515px;
+}
+
+.login-logo {
+  width: 52px;
+  height: 52px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  gap: 10px;
+  background: $gradient-login-logo;
+  box-shadow: $shadow-login-logo;
+  border-radius: 100px;
+}
+
+.login-title {
+  font-family: $font-family-inter;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 110%;
+  text-align: center;
+  letter-spacing: -0.015em;
+  color: $color-text-primary;
+  margin: 0;
+}
+
+.login-header {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.login-subtitle {
+  margin: 0;
+  font-family: $font-family-inter;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  text-align: center;
+  color: $color-border;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.login-fields {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-actions {
+  width: 100%;
+}
+
+.login-forgot {
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  font-size: $font-size-sm;
+  color: $color-brand;
+  cursor: pointer;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
+.login-error {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: $color-login-error-bg;
+  border: 1px solid $color-login-error-border;
+  color: $color-error;
+  font-size: $font-size-sm;
+}
+
+.login-or {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.login-or::before,
+.login-or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: $color-neutral-260;
+}
+
+.login-or-text {
+  font-family: $font-family-inter;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: $color-neutral-260;
+}
+
+.login-secondary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.login-secondary-text {
+  font-family: $font-family-inter;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  text-align: center;
+  color: $color-neutral-800;
+}
+
+.login-secondary-link {
+  padding: 0;
+  font-family: $font-family-inter;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 150%;
+  color: $color-brand;
+  text-decoration-line: underline;
+}

@@ -1,0 +1,110 @@
+@use "@/styles/variables" as *;
+
+.product-detail-modal {
+  &__footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .product-detail-modal__body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__image {
+    text-align: center;
+    img {
+      max-height: 280px;
+      object-fit: contain;
+    }
+  }
+
+  &__description {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: $color-text-secondary;
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__row {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+  }
+
+  &__label {
+    flex: 0 0 120px;
+    font-weight: 600;
+    font-size: 13px;
+    color: $color-text-tertiary;
+  }
+
+  &__value {
+    font-size: 14px;
+    color: $color-text-dark-soft;
+  }
+
+  &__section {
+    padding-top: 12px;
+    border-top: 1px solid $color-border-light;
+  }
+
+  &__section-title {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: $color-text-dark-soft;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  &__tag {
+    padding: 4px 10px;
+    font-size: 12px;
+    background: $color-neutral-200;
+    border-radius: 6px;
+    color: $color-text-secondary;
+  }
+
+  &__reviews {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__review {
+    padding: 10px;
+    background: $color-neutral-270;
+    border-radius: 8px;
+  }
+
+  &__review-rating {
+    font-weight: 600;
+    margin-right: 8px;
+  }
+
+  &__review-author {
+    font-size: 12px;
+    color: $color-text-tertiary;
+  }
+
+  &__review-comment {
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}

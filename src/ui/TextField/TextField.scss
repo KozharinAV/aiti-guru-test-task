@@ -1,0 +1,91 @@
+@use "styles/variables" as *;
+
+.ui-field-root {
+  width: 100%;
+}
+
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.ui-input-prefix,
+.ui-input-suffix {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ui-field-label {
+  font-family: $font-family-inter;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: -0.015em;
+  color: $color-input-label;
+}
+
+.ui-field-label-required {
+  color: $color-error;
+}
+
+.ui-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 55px;
+  max-height: 55px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1.5px solid $color-neutral-300;
+  background: $color-neutral-50;
+  color: $color-icon-muted;
+}
+
+.ui-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: $color-neutral-900;
+  background: transparent;
+}
+
+.ui-input::placeholder {
+  color: $color-input-placeholder;
+}
+
+.ui-field-error {
+  font-size: 14px;
+  color: $color-error;
+  min-height: 1.25em;
+  line-height: 1.25;
+}
+
+.ui-field-error--placeholder {
+  color: transparent;
+  user-select: none;
+  pointer-events: none;
+}
+
+.ui-input-wrapper--error {
+  border-color: $color-error;
+}
+
+.ui-input-icon-button {
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+.ui-input-prefix svg,
+.ui-input-suffix svg,
+.ui-input-icon-button svg {
+  stroke: $color-icon-muted;
+}

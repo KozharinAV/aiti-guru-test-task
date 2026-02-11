@@ -1,0 +1,27 @@
+@use "@/styles/variables" as *;
+
+.products-toolbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 16px;
+  padding: 30px 30px 0 0;
+}
+
+.products-toolbar__title {
+  font-family: $font-family-cairo;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 20px;
+  color: $color-text-secondary;
+}
+
+.products-toolbar__actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}

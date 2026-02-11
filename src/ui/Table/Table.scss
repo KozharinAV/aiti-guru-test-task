@@ -1,0 +1,130 @@
+@use "styles/variables" as *;
+
+.ui-table-wrapper {
+  width: 100%;
+}
+
+.ui-table {
+  width: 100%;
+}
+
+.ui-table-wrapper .resize-handle:hover {
+  background-color: $color-primary-accent;
+}
+
+.ui-table-wrapper .ant-table-cell {
+  --z-offset-reverse: 0 !important;
+}
+
+.ui-table-wrapper .ant-pagination {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  margin: 0 auto;
+  height: 30px;
+}
+
+.ui-table-wrapper .ant-pagination-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: 1px solid $color-neutral-250;
+  border-radius: $radius-sm;
+  box-shadow: $shadow-table-pagination;
+  font-family: $font-family-cairo;
+  font-style: normal;
+  font-weight: 400;
+  font-size: $font-size-md;
+  line-height: 26px;
+  color: $color-neutral-600;
+}
+
+.ui-table-wrapper .ant-pagination-item a {
+  color: inherit;
+}
+
+.ui-table-wrapper .ant-pagination-item-active {
+  background: $color-brand-soft;
+  border-color: transparent;
+  box-shadow: $shadow-table-pagination;
+  color: $color-neutral-50;
+}
+
+.ui-table-wrapper .ant-pagination-item-active a {
+  color: $color-neutral-50;
+}
+
+.ui-table-wrapper .ant-pagination-prev .ant-pagination-item-link,
+.ui-table-wrapper .ant-pagination-next .ant-pagination-item-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: $radius-sm;
+  border: 1px solid $color-neutral-250;
+  box-shadow: $shadow-table-pagination;
+  color: $color-neutral-600;
+  margin-inline-end: 0 !important;
+}
+
+.ui-table-wrapper .ant-pagination-prev,
+.ui-table-wrapper .ant-pagination-jump-prev,
+.ui-table-wrapper .ant-pagination-jump-next {
+  margin-inline-end: 0 !important;
+}
+
+.ui-table-wrapper .ant-table-selection-column .ant-checkbox-inner {
+  width: 16px;
+  height: 16px;
+  border-radius: $radius-sm;
+}
+
+.ui-table-wrapper
+  .ant-table-selection-column
+  .ant-checkbox-checked
+  .ant-checkbox-inner {
+  background-color: $color-checkbox-checked;
+  border-color: $color-checkbox-checked;
+}
+
+.ui-table-wrapper
+  .ant-table-selection-column
+  .ant-checkbox-checked
+  .ant-checkbox-inner::after {
+  opacity: 0;
+}
+
+.ui-table-wrapper .ant-table-tbody > tr.ant-table-row-selected > td {
+  background-color: $color-background !important;
+}
+
+.ui-table-wrapper
+  .ant-table-tbody
+  > tr.ant-table-row-selected
+  > td:first-child {
+  position: relative;
+}
+
+.ui-table-wrapper
+  .ant-table-tbody
+  > tr.ant-table-row-selected
+  > td:first-child::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background-color: $color-checkbox-checked;
+}

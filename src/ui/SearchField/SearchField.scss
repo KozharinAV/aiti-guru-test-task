@@ -1,0 +1,52 @@
+@use "styles/variables" as *;
+
+.ui-search-field {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: $spacing-md $spacing-xl;
+  gap: $spacing-sm;
+  width: 100%;
+  height: 48px;
+  background: $color-neutral-200;
+  border-radius: $radius-lg;
+  border: none;
+  transition: background $transition-normal;
+
+  &:focus-within {
+    background: $color-neutral-200;
+    outline: none;
+  }
+
+  &__prefix {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: $color-icon-muted;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: $font-family-inter;
+    font-size: $font-size-lg;
+    font-weight: 500;
+    line-height: 1.2;
+    color: $color-neutral-900;
+  }
+
+  &__input::placeholder {
+    color: $color-input-placeholder;
+  }
+
+  &__clear {
+    padding: 0;
+    min-width: 0;
+    min-height: 0;
+  }
+}
